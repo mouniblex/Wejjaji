@@ -138,7 +138,7 @@ export default function Portfolio() {
           >
             <X size={32} />
           </button>
-          <img
+          <img id='img'
             src={selectedImage}
             alt="Full preview"
             className="max-w-[90%] max-h-[80%] rounded-lg shadow-lg"

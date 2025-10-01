@@ -134,7 +134,7 @@ export default function Footer() {
         <p>All rights reserved © {new Date().getFullYear()}</p>
 
         {/* Designer Credit */}
-        <a href="https://www.instagram.com/7mounib/?hl=fr" target="_blank"><h2 className="text-transparent font-bold bg-clip-text bg-gradient-to-r from-white via-gray-800 to-white bg-[length:200%_auto] animate-gradient">
+        <a href="https://www.instagram.com/77mounib/?hl=fr" target="_blank"><h2 className="text-transparent font-bold bg-clip-text bg-gradient-to-r from-white via-gray-800 to-white bg-[length:200%_auto] animate-gradient">
           Created by MOUNIB
         </h2></a>
 

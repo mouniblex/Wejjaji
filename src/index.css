@@ -7,6 +7,7 @@ html {
 @layer base {
 
 html, body, #root {
+  cursor: url('./assets/cursors/cursorDark.png'), auto;
   @apply w-full h-full min-h-screen m-0 p-0 text-white bg-black;
 }
 
@@ -19,7 +20,8 @@ html, body, #root {
     @apply text-3xl font-bold;
   }
 
-  a {
+  a, img {
+      cursor: url('./assets/cursors/pointerDark.png') 2 2, pointer;
     @apply font-medium text-purple-400 no-underline transition-colors;
   }
   a:hover {
@@ -27,7 +29,13 @@ html, body, #root {
   }
 
   button {
+      cursor: url('./assets/cursors/pointerDark.png') 2 2, pointer;
     @apply rounded-lg border border-transparent px-4 py-2 font-medium bg-purple-600 hover:bg-purple-700 transition-colors;
+  }
+
+  html::selection {
+    background-color: #747bff;
+    color: white;
   }
 }
 
