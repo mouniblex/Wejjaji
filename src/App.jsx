@@ -5,6 +5,7 @@ import Process from "./components/Process";
 import Testimonials from "./components/Testimonials";
 import Pricing from "./components/Pricing";
 import Footer from "./components/Footer";
+import Top from "./components/ButtonTop";
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
         <Pricing />
         <Testimonials />
         <Footer />
+        <Top />
     </div>
   );
 }
